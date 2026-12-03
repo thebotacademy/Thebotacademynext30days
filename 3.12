@@ -1,0 +1,34 @@
+Neenga Cricket velayadringana bat, ball la epdi use pannanum nu therinjupinga. Adhe maadhiri Gen AI Engineer aaganumna, LLM-um RAG-um mattum padicha podhaadhu — indha tools-um therinjirukkanum!
+
+LLM apps and agents build panna OpenAI SDK, Claude SDK, LiteLLM, Ollama, LangGraph, MCP.
+
+RAG build panna PyMuPDF, RapidOCR, sentence-transformers, pgvector, LangChain, LlamaIndex.
+
+AI apps-ah test panni secure panna Ragas, DeepEval, promptfoo, OpenTelemetry, Arize Phoenix, Presidio.
+
+Fine-tune panni deploy panna PEFT, TRL, bitsandbytes, vLLM, FastAPI, Azure AI Foundry.
+
+Aana ellathayum ore naal-la learn panna try pannadheenga. First, oru simple RAG app build pannunga. Appuram testing, agents, fine-tuning nu step-by-step move pannunga.
+
+Indha twenty-four tools-oda resource list venumna, follow pannitu “TOOLS” nu comment pannunga.
+
+Indha madhiri RAG and LLM learn pannanum na  TheBotAcademy.in website-la courses irukku. Website check panni learn pannunga!
+
+
+
+
+Oru hundred-floor building-la, rendu identical eggs irukku. Oru particular floor-la irundhu drop panninaa egg break aagum. Adhukku keezha endha floor-la drop pannalum break aagaadhu.
+
+Andha exact floor-ah minimum attempts-la kandupidikkanum. Idhu oru famous LeetCode interview problem! Neenga enna pannuveenga? Pause pannitu answer yosichu comment pannunga!
+
+First, ovvoru floor-ah test pannalaam. First floor-la drop panninaa break aagala. Second floor-la break aagala. Ippadi one-by-one pona, worst case-la hundred attempts aagum.
+
+Appo, ten-ten floor-ah jump panninaa enna? First egg-ah tenth floor-la drop pannunga. Break aagala-na, twentieth floor. Appuram thirtieth, fortieth nu continue pannunga.
+
+Oru point-la first egg break aagum. Ippo important clue enna-na, last safe floor-kum egg break aana floor-kum naduvula dhaan answer irukku!
+
+First egg break aanaalum, second egg safe-ah irukkum. So andha small range-la second egg-ah one-by-one drop panni, exact floor-ah kandupidikkalaam.
+
+Idhu dhaan indha problem-oda smart approach — ella hundred floors-um check pannaama, first oru small range-ah identify panni, appuram answer find pannradhu.Indha maadhiri problems-ah creative-ah, step-by-step learn panna TheBotAcademy.in website check panni learn pannuga. Follow pannitu, unga answer comment pannunga!
+
+Indha maadhiri problems-ah creative-ah, step-by-step learn panna TheBotAcademy.in website check pannunga. Follow pannitu, unga answer comment pannunga!
