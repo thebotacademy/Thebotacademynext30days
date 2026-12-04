@@ -1,0 +1,33 @@
+AI vachi minutes la build panreenga ana adhuku pinnadi adhu enna pannudhunu theriyuma?
+
+Unga Question ah, adhu first tokens-ah split aagum. Andha tokens model-kku anuppum. Model, unga question-um previous context-um process panni, next token enna varanum-nu predict pannite answer generate pannum.
+
+Aana answer-ku extra information thevai-na, app search system use pannalaam. Unga question embedding-ah convert aagi, vector database-la similar information search pannum. Relevant documents retrieve panni model-kku context-ah kudukkum. Idhudhaan RAG.
+
+Web search use panra app-na, unga question search query-ah maarum. Search tool results eduthu backend moolama model-kku thiruppi anuppum. Model andha results use panni answer compose pannum.
+
+So, ella AI app-um search pannadhu illa. Model, backend, data, tools—ivanga serndhu work pannumbodhu dhaan complete AI app form aagum.
+AI la epdi build pannirukinga, epdi work aagudhunu step by step detail ah oru document ready panni vachiruka, adhu venumna follow pannitu "AI" nu comment pannuga.
+Indha mari AI pathi learn pannanumna TheBotAcademy.in-la LLM, RAG, Agentic AI courses explore pannunga.
+
+
+
+
+
+AI Engineer aganum nu ela skills um learn pantu irukingala, edhu important nu na ranking panra, adhula strong ah irunga.
+
+S-tier-la LLM fundamentals, RAG, evaluation, context engineering. Idhudhaan strong foundation.
+
+A-tier-la Python, APIs, tool calling, AI agents, guardrails and security.
+
+B-tier-la embeddings, vector databases, observability, structured outputs, agent orchestration.
+
+C-tier-la deployment, MCP, cost and latency optimization.
+
+D-tier-la fine-tuning, multimodal and voice.
+
+F-tier-la prompt tricks mattum chase panradhu, every new tool-ah follow panradhu.
+
+Aana idhu fixed hiring rule illa—skills learn panna oru priority list. RAG build pannunga, evals use panni test pannunga, unga project epdi work aagudhu-nu explain panna practice pannunga.Enna skills la important ah learn pannanum epdi learn pannanum nu detail ah oru document ready panni vachiruka, adhu venumna the bot academy follow pannitu "Rank" nu comment pannuga.
+
+Indha skills learn pannanumna TheBotAcademy.in-la LLM, RAG, Agentic AI courses explore pannunga.
