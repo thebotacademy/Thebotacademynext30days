@@ -1,0 +1,35 @@
+Flipkart Big Billion Days survive aagum. IRCTC Tatkal la crash aagum. Adhe madhiri unga backend-ku oru million requests per second vandha enna aagum? Crash aagiduma?
+
+First, single server mattu pathadhu. Load balancer, multiple servers, auto-scaling venum.
+
+Database slow aana, servers add pannradhu mattum solution illa. Read replicas, Redis caching, and sharding use pannalaam.
+
+API-la oru million records return panna koodadhu. Pagination and cursor-based fetching use pannunga.
+
+Monolith-ah microservices-ah maathina performance automatically improve aagadhu. Network calls increase aagalaam. Proper service communication and observability mukkiyam.
+
+Cricket score-ku million users refresh pannumbodhu, CDN, caching, and WebSockets help pannum. Peak traffic-la queueing, rate limiting, graceful degradation venum.
+
+Idhellam real production scaling challenges—interview-layum kekkura system design questions.Complete guidance document venumna, follow pannitu “SCALE” nu comment pannunga. Idhula neraya technical terms la sollirupa adha pathi padikanumna thebotacademy.in website la courses iruku.
+
+
+
+
+
+Unga car thirudu poiduchu ana adhu pakathu theru la irukunu kandupudichitinga, ana , andha car la gps ila, aprm epdi kandupudichinga. Airtag, idhu theriyuma ungaluku
+
+AirTag unga phone-kitta direct-ah pesadhu. Bluetooth-la “I am here” nu signal mattum anuppum.
+
+Oru iPhone adha kadandhu pona, adhu signal-ah detect panni, andha location-ah Find My network-ku securely anuppum. Idhu crowdsourcing. Apple-oda Find My network-la billion devices irukku.
+
+Aana privacy? Location encrypted-ah irukkum. Stranger-kum Apple-kum unga AirTag location-ah identify panna mudiyadhu.Idhuku peru dhan end to end encryption.
+
+Yaaravathu unga bag-la AirTag vechu follow panna? Unknown AirTag unga kooda travel pannina, phone alert kudukkum; AirTag beep-um pannum.
+
+Aana car thirudina thief-um AirTag-oda travel pannuvaan. Beep aana avanukku warning poidume!
+
+Appo enna seiyanum—beep panni victim-ah protect panradha, illa silent-ah vechu thief-ah catch panradha?
+
+Full explanation + interview-la epdi answer pannanum nu resource document venumna, follow pannitu “AIRTAG” nu comment pannunga.
+
+Indha madhiri Agentic AI, rag, LLM courses-ku TheBotAcademy.in explore pannunga.
