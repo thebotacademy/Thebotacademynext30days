@@ -1,0 +1,44 @@
+IPL final. Last over. Six balls-la twelve runs venum. Oru million users same time score check panna, unga app enna aagum?
+
+First ball. Traffic sudden-ah increase aagudhu. Single server handle panna mudiyadhu. Load balancer requests-ah distribute pannum; auto-scaling extra servers add pannum.
+
+Second ball. Scoreboard update slow. Ellarum same data paakuraanga. Redis cache repeated reads-ah reduce pannum; read replicas database load-ah share pannum.
+
+Third ball. Full scorecard click panna, API huge data send panna try pannudhu. App slow. Pagination use pannunga.
+
+Fourth ball. Monolith-ah microservices-ah maathitaanga. Aana app innum slow. Yen? Service-to-service network calls latency increase pannalaam.
+
+Fifth ball. Oru star player six adikkiraar. Ellarum avaroda stats paakuraanga. Hot key problem! Popular data-ku caching and traffic distribution mukkiyam.
+
+Last ball. System overload. Queue, rate limiting, graceful degradation use panni core features-ah protect pannanum.
+
+Scaling-na servers add panradhu mattum illa. Bottleneck-ah kandupidichu, system-ah test panni, traffic-ah manage panradhu.
+
+Indha maadhiri real production scaling mistakes avoid panna full notes PDF venumna follow pannitu “PDF” nu comment pannunga.. Indha madhiri interesting ah Agentic AI, rag , LLM courses learn panna TheBotAcademy.in visit pannunga
+
+
+
+
+
+
+
+
+Night twelve AM. PhonePe-la irundhu Google Pay-ku fifty thousand rupees anuppureenga. Payment stuck!
+
+First problem. Oru microservice crash aagudhu. Adha depend pannirukkura services-um slow aagalaam. Idhu cascading failure. Circuit breaker and bulkhead patterns help pannum.
+
+Second. Redis ten seconds down. Thirumba varumbodhu, ella request-um database-ku pogudhu. Idhu cache stampede. Cache warming, rate limiting, request queueing help pannum.
+
+Third. Unga session oru server-la irukku; next request vera server-ku pogudhu. Sticky sessions use pannalaam. Aana distributed cache-na, multiple servers shared data access pannalaam.
+
+Fourth. Netflix-la recommendations update aaguradhu maadhiri, event streaming-la Kafka use panni services-ku events share pannalaam.
+
+Fifth. Payment PhonePe, payment network, bank, receiving app nu multiple systems cross pannumbodhu, enga delay-nu kandupidikka distributed tracing and trace ID venum.
+
+Sixth. Network retry aagumbodhu, same payment duplicate aaga koodadhu. Adhukku idempotency keys and transaction reconciliation mukkiyam.
+
+Oru payment-ku pinnadi ivlo system design challenges irukku. Neenga manage panreengala, illa AI manage panudha?
+
+Indha six microservices interview questions-oda full PDF notes venumna, “PDF” nu comment pannunga. Naanga DM panrom.
+
+Indha madhiri Agentic AI, rag, LLM courses-ku TheBotAcademy.in visit pannunga.
