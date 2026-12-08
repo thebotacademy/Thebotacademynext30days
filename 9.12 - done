@@ -42,11 +42,11 @@ Neenga Google Docs-la oru paragraph ezhuthirukkinga. Appo unga friend vera edath
 
 Solution enna? Idhukku peru Conflict Resolution.
 
-Simple-ah sonna, rendu peroda changes-ah serthu veikkanum. Google indha trick use pannum. “Last edit yaaru pannanga?” nu paathu, rendu changes-um merge pannidum.
+Simple-ah sonna, rendu peroda changes-ah serthu veikkanum. Google indha trick use pannum. “Last edit yaaru pannanga?” paathu, rendu changes-um merge pannidum.
 
 Illana, Version History vechukkanum. Thappaana, back pogalaam. 
 
-Night twelve 'o clock. Server crash aagiduchu. Aayiram per payment panraanga. Server thirumbi vandha appuram, nooru perukku same amount rendu thadava poyiruku.
+Night twelve'o clock. Server crash aagiduchu. Aayiram per payment panraanga. Server thirumbi vandha appuram, nooru perukku same amount rendu thadava poyiruku.
 Solution enna? Idhukku peru Idempotency.
 
 Simple-ah sonna, oru payment-ku oru unique number kodunga. Adhe number rendu thadava vandhaalum, system “already nadandhuchu” nu sollidum. Second time amount pogadhu.
