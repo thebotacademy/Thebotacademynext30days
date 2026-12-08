@@ -6,9 +6,9 @@ Second ball. Scoreboard update slow. Ellarum same data paakuraanga. Redis cache 
 
 Third ball. Full scorecard click panna, API huge data send panna try pannudhu. App slow. Pagination use pannunga.
 
-Fourth ball. Monolith-ah microservices-ah maathitaanga. Aana app innum slow. Yen? Service-to-service network calls latency increase pannalaam.
+Fourth ball. Monolith-ah microservices-ah maathitaanga. Aana app innum slow. Yen? Service-to-service network calls latency increase pannum.
 
-Fifth ball. Oru star player six adikkiraar. Ellarum avaroda stats paakuraanga. Hot key problem! Popular data-ku caching and traffic distribution mukkiyam.
+Fifth ball. Oru star player six adikkiraaru. Ellarum avaroda stats paakuraanga. Hot key problem! Popular data-ku caching and traffic distribution mukkiyam.
 
 Last ball. System overload. Queue, rate limiting, graceful degradation use panni core features-ah protect pannanum.
 
