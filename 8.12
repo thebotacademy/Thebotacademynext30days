@@ -23,22 +23,24 @@ Indha maadhiri real production scaling mistakes avoid panna &  auto-scaling, Loa
 
 
 
-Night twelve AM. PhonePe-la irundhu Google Pay-ku fifty thousand rupees anuppureenga. Payment stuck!
+Night twelve AM. PhonePe-la irundhu Google Pay-ku fifty thousand rupees anuppureenga. Payment stuck! aduthu enna pannuvinga?, idha oru interview la kudum ketrukanga
 
-First problem. Oru microservice crash aagudhu. Adha depend pannirukkura services-um slow aagalaam. Idhu cascading failure. Circuit breaker and bulkhead patterns help pannum.
+First problem. Oru microservice crash aagudhu. Adha depend pannirukkura services-um slow aagudhu. Idhukku Circuit Breaker and Bulkhead use pannalaam.
 
-Second. Redis ten seconds down. Thirumba varumbodhu, ella request-um database-ku pogudhu. Idhu cache stampede. Cache warming, rate limiting, request queueing help pannum.
+Circuit Breaker-na, short circuit aagumbodhu current cut panra maadhiri, failure aana service-ku requests anuppuradha stop pannum. Bulkhead-na, oru service problem innoru service-a affect pannaama isolate pannum.
 
-Third. Unga session oru server-la irukku; next request vera server-ku pogudhu. Sticky sessions use pannalaam. Aana distributed cache-na, multiple servers shared data access pannalaam.
+Second problem. Redis ten seconds down. Ippo ellaarum database-ku request anuppuraanga. Database-ku ore naal-la Diwali sale vandha maadhiri aagidum!
 
-Fourth. Netflix-la recommendations update aaguradhu maadhiri, event streaming-la Kafka use panni services-ku events share pannalaam.
+Idha solve panna Cache Warming, Rate Limiting, Request Queueing use pannalaam.
 
-Fifth. Payment PhonePe, payment network, bank, receiving app nu multiple systems cross pannumbodhu, enga delay-nu kandupidikka distributed tracing and trace ID venum.
+Cache Warming-na, Redis restart aaguradhukku munnaadiye important data-va load panradhu. Rate Limiting-na, oru second-ku evlo requests allow pannanum-nu limit podradhu. Request Queueing-na, requests-ah line-la nikka vechu, database handle panna mudinja speed-la process panradhu.
 
-Sixth. Network retry aagumbodhu, same payment duplicate aaga koodadhu. Adhukku idempotency keys and transaction reconciliation mukkiyam.
+Third problem. Network retry aagumbodhu, same payment rendu thadava process aagudhu.
 
-Oru payment-ku pinnadi ivlo system design challenges irukku. Neenga manage panreengala, illa AI manage panudha?
+Idhukku Idempotency Keys use pannalaam. Oru payment-ku unique ID kuduppom. Same request thirumba vandhaalum, payment duplicate aagaama system identify pannidum.
 
-Indha six microservices interview questions-oda & answer oda full explanation PDF notes la iruku, adhu venumna follow pannitu, “PDF” nu comment pannunga. Naanga DM panrom.
+Oru payment-ku pinnadi ivlo system design challenges irukku!
+
+Indha three mattum ilama indha mari neraya microservices interview questions and answeroda full explanation PDF notes la iruku, adhu venumna follow pannitu, “PDF” nu comment pannunga. Naanga DM panrom.
 
 Indha madhiri Agentic AI, rag, LLM courses-ku TheBotAcademy.in visit pannunga.
