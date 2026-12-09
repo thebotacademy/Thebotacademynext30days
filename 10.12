@@ -1,0 +1,38 @@
+OpenAI, Google, Meta... moonu perum oru secret weapon use panraanga. Adhu dhan rag. But enna rag nu solla maataanga.Ana na solra .
+Semantic rag-la, unga question-um documents-um meaning based-ah compare pannuvaanga. Aana exact keyword miss aagura chance irukku. “MS Dhoni two thousand eleven” nu ketta, andha year document-la irundhaalum, semantic search mattum use pannumbodhu miss aagalaam.
+
+Next, Graph rag. People, companies, products-ku idaiyila connections create pannum. “Zomato CEO yaaru?” nu ketta, Zomato-lendhu CEO-kku, appuram name-kku link follow panni, multiple documents-la irukkura information-ah connect pannum.
+
+Agentic rag-la, agent retrieval process-ah control pannum. Enna search pannanum, results relevant-ah irukka, innum information venuma-nu decide pannum. Thevai-na, additional searches panni answer-ah improve pannum.
+
+Semantic rag meaning-ah thedum. Graph rag connections-ah follow pannum. Agentic rag search process-ah manage pannum.
+
+Unga use case-ku yetha rag type select pannanum.
+
+Indha ten rag types-oda full cheat sheet venumna, follow pannitu “rag” nu comment pannunga.
+
+Indha madhiri advanced ah rag and Agentic AI courses-ku TheBotAcademy.in check pannunga
+
+
+
+
+
+Instagram feed epdi 1 second la load aagudhu? 2 Billion people irundhum. Adhu dhan system design magic.
+Neenga Insta open panreenga. 1000 posts 1 second la varudhu. 2 Billion users irundhum server crash aagala.
+Idhoda solution dhaan Hybrid Fanout.
+
+Virat Kohli maadhiri celebrity post panninaa, avara follow panra millions of users-ku udane push panna maattaanga. User app open pannumbodhu, andha post fetch aagum. Idhu Pull.
+
+Unga friend post panninaa, andha post unga feed-ku munnaadiye push pannidum. Idhu Push. Rendu method-um serndhu use pannradhu dhaan Hybrid Fanout.
+
+Next,Uber la un veetu nerukama 3 driver irukaanga. But app la 5 kilometer dooram nu kaatudhu. Enna aachu?
+Ella drivers-aiyum search pannama, unga location-kku pakkathula irukkura area-la mattum search pannanum.
+
+Adhukku use aaguradhu Geospatial Indexing. Map-ah chinna areas-ah divide panni, nearby drivers-ah andha area-la search pannuvaanga.
+
+Then Geohash and redis use pannuvanga, location-ah oru short text code-ah represent pannra method dhan geohash. Redis-na, data-va memory-la fast-ah store panni retrieve panna use aagura data store. Redis-la Geohash-based location data vechaa, nearby drivers-ah quick-ah find panna help aagum.
+
+System Design interview-la, problem enna-nu purinjukittu, adhukku yetha technique select pannradhu dhaan mukkiyam.
+
+Indha maadhiri endha situation la enna pannanum , endha technique use pannanum and System Design interview questions-oda resource venumna follow pannitu, “SYSTEM” nu comment pannunga. Indha mari advanced ah learn thebotacademy.in la neraya courses iruku , learn pannuga
+AI and Agentic AI courses-ku TheBotAcademy.in check pannunga.
